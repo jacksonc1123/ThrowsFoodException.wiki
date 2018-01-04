@@ -1,6 +1,6 @@
 ![](https://github.com/jacksonc1123/ThrowsFoodException/blob/development/project-angular/src/assets/rev-brand.png)
 # **EagREats: Food ordering app**
-**EagREats** is an online ordering pizza application. All users can register and login...
+**EagREats** is an online ordering application. It allows businesses to register their restaurants and add their individual items to a menu that customers can order from using an account marked as an administrator. A customer can log in and then choose among as many businesses that are registered and order items from the individual business' menu. The customer can view their own order history and the business can look at the total number of orders placed.
 
 
 ## Development & Conventions
