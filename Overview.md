@@ -1,1 +1,0 @@
-This is a multi-tiered web application built on the Spring Boot framework using Spring Data on the back end and uses Angular 4 on the front end. 
